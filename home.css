@@ -1,0 +1,147 @@
+            /* Global styles */
+            * {
+                margin: 0;
+                padding: 0;
+                box-sizing: border-box;
+                font-family: 'Arial', sans-serif;
+              }
+              
+              body {
+                background-image: url('dental-background.jpg.jpeg'); /* Replace with your dental setup image */
+                background-size: cover;
+                background-position: center;
+                background-repeat: no-repeat;
+                background-attachment: fixed;
+                color: #333;
+                line-height: 1.6;
+                min-height: 100vh;
+                position: relative;
+              }
+              
+              /* Header styles */
+              .header {
+                background-color: rgba(0, 119, 182, 0.9);
+                padding: 40px;
+                display: flex;
+                justify-content: center;
+                gap: 40px;
+                box-shadow: 0 4px 10px rgba(0, 0, 0, 0.2);
+                position: sticky;
+                top: 0;
+                z-index: 100;
+              }
+              
+              /* Button styles */
+              .header button {
+                background-color: transparent;
+                border: none;
+                color: white;
+                padding: 20px 30px;
+                font-weight: bold;
+                font-size: 24px;
+                cursor: pointer;
+                transition: all 0.3s ease;
+                border-radius: 8px;
+              }
+              
+              .header button:hover {
+                background-color: rgba(255, 255, 255, 0.2);
+                transform: translateY(-4px);
+              }
+              
+              /* Main content styles */
+              .main {
+                position: absolute;
+                bottom: 200px;
+                left: 100px;
+                max-width: 650px; /* Slightly increased from 600px */
+                padding: 35px 40px; /* Slightly increased padding */
+                background-color: rgba(255, 255, 255, 0.8);
+                border-radius: 16px;
+                box-shadow: 0 4px 30px rgba(0, 0, 0, 0.1);
+                font-size: 22px; /* Increased from 18px */
+                line-height: 1.8;
+                color: #333;
+                text-align: left;
+              }
+              
+              /* Space for footer (not included in HTML but reserved space) */
+              .footer-space {
+                height: 160px;
+                width: 100%;
+              }
+              
+              /* Responsive adjustments */
+              @media (max-width: 1200px) {
+                .header {
+                  flex-direction: column;
+                  gap: 20px;
+                }
+                
+                .main {
+                  left: 40px;
+                  right: 40px;
+                  bottom: 160px;
+                  max-width: calc(100% - 80px);
+                  font-size: 16px; /* Returned to original responsive size */
+                }
+              }
+                  /* Footer Styles */
+              .footer-line {
+                background-color: rgba(0, 119, 182, 0.9); /* Matches header background */
+                width: 100%;
+                padding: 30px 0;
+                position: fixed;
+                bottom: 0;
+                left: 0;
+                display: flex;
+                justify-content: center;
+                align-items: center;
+                gap: 30px;
+                box-shadow: 0 -4px 10px rgba(0, 0, 0, 0.2);
+              }
+              
+              .footer-line a {
+                display: inline-flex;
+                align-items: center;
+                justify-content: center;
+                width: 40px;
+                height: 40px;
+                border-radius: 50%;
+                background-color: white;
+                transition: all 0.3s ease;
+              }
+              
+              .footer-line a:hover {
+                transform: translateY(-5px);
+                box-shadow: 0 5px 10px rgba(0, 0, 0, 0.2);
+              }
+              
+              .footer-line img {
+                width: 24px;
+                height: 24px;
+                object-fit: contain;
+              }
+              
+              /* Make sure main content doesn't get hidden behind the fixed footer */
+              .main {
+                margin-bottom: 100px; /* Add space for footer */
+              }
+              
+              /* Responsive adjustments */
+              @media (max-width: 768px) {
+                .footer-line {
+                  padding: 20px 0;
+                  gap: 20px;
+                }
+                
+                .footer-line a {
+                  width: 35px;
+                  height: 35px;
+                }
+                
+                .footer-line img {
+                  width: 20px;
+                  height: 20px;
+                }
+              }  

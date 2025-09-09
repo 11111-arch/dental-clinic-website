@@ -1,0 +1,226 @@
+<!DOCTYPE html>
+<html>
+    <head>
+        <title>Staff Portal - Healthy Smile Dental Clinic</title>
+        <link rel="icon" type="image/x-icon" href="dentalfavicon.jpeg">
+        <meta charset="UTF-8">
+        <meta name="viewport" content="width=device-width, initial-scale=1.0">
+        <link rel="stylesheet" href="staff.css">
+    </head>
+    <body>
+
+        <div class="header">
+            <a href="index.html"><button class="home-button">HOME</button></a>
+            <a href="services.html"><button class="service-button">SERVICE</button></a>
+            <a href="appointment.html"><button class="appointment-button">APPOINTMENT</button></a>
+            <a href="about.html"><button class="about-button">ABOUT</button></a>
+        </div>
+
+        <!-- Login Form Container -->
+        <div class="login-container" id="loginContainer">
+            <div class="login-header">
+                <h1>Staff Portal</h1>
+                <p>Enter your credentials to access the portal</p>
+            </div>
+            
+            <div id="loginError" class="error-message">
+                Invalid staff name or ID. Please try again.
+            </div>
+            
+            <form id="staffLoginForm">
+                <div class="form-group">
+                    <label for="staffName">Staff Name</label>
+                    <input type="text" id="staffName" name="staffName" required>
+                </div>
+                <div class="form-group">
+                    <label for="staffId">Staff ID</label>
+                    <input type="password" id="staffId" name="staffId" required>
+                </div>
+                <button type="submit" class="login-btn">Login</button>
+            </form>
+            
+            <a href="index.html" class="back-link">Back to Homepage</a>
+        </div>
+
+        <!-- Dashboard Container -->
+        <div class="dashboard" id="dashboard">
+            <div class="dashboard-header">
+                <h2 class="welcome-text">Welcome, <span id="staffNameDisplay">Staff Member</span></h2>
+                <button id="logoutBtn" class="logout-btn">Logout</button>
+            </div>
+            
+            <div class="dashboard-nav">
+                <div class="nav-tab active" data-tab="patients">Patients</div>
+                <div class="nav-tab" data-tab="future-appointments">Future Appointments</div>
+                <div class="nav-tab" data-tab="past-appointments">Past Appointments</div>
+                <div class="nav-tab" data-tab="new-patients">New Patients</div>
+                <div class="nav-tab" data-tab="students">Student Applications</div>
+                <a href="generate_report.php"><div class="nav-tab">Reports</div></a>
+            </div>
+            
+            <div class="dashboard-content">
+                <!-- Patients Tab -->
+                <div id="patientsTab" class="tab-content active">
+                    <div class="dashboard-section">
+                        <h3 class="section-title">Patient List</h3>
+                        <ul class="dashboard-list">
+                            <li>John Doe - ID: 1001 - Last Visit: 12/04/2025</li>
+                            <li>Jane Smith - ID: 1002 - Last Visit: 23/04/2025</li>
+                            <li>Michael Johnson - ID: 1003 - Last Visit: 18/04/2025</li>
+                            <li>Emily Brown - ID: 1004 - Last Visit: 20/04/2025</li>
+                            <li>Robert Davis - ID: 1005 - Last Visit: 15/04/2025</li>
+                            <li>Kofi Annan - ID: 1009 - Last Visit: 22/04/2025</li>
+                            <li>Ama Serwaa - ID: 1010 - Last Visit: 17/04/2025</li>
+                            <li>Kwame Nkrumah - ID: 1011 - Last Visit: 10/04/2025</li>
+                            <li>Abena Pokuaa - ID: 1012 - Last Visit: 05/04/2025</li>
+                            <li>Yaw Mensa - ID: 1013 - Last Visit: 01/04/2025</li>
+                        </ul>
+                    </div>
+                </div>
+                
+                <!-- Future Appointments Tab -->
+                <div id="future-appointmentsTab" class="tab-content">
+                    <div class="dashboard-section">
+                        <h3 class="section-title">Future Appointments</h3>
+                        <ul class="dashboard-list">
+                            <li>02/05/2025 - 10:00 AM - John Doe - Dental Cleaning</li>
+                            <li>02/05/2025 - 11:30 AM - Sarah Wilson - Consultation</li>
+                            <li>03/05/2025 - 09:00 AM - Michael Johnson - Root Canal</li>
+                            <li>03/05/2025 - 02:00 PM - Emily Brown - Tooth Extraction</li>
+                            <li>04/05/2025 - 10:30 AM - David Lee - Dental Check-up</li>
+                            <li>05/05/2025 - 09:15 AM - Kofi Annan - Dental Filling</li>
+                            <li>05/05/2025 - 11:00 AM - Ama Serwaa - Wisdom Tooth Removal</li>
+                            <li>06/05/2025 - 10:00 AM - Kwame Nkrumah - Dental Crown</li>
+                            <li>06/05/2025 - 02:30 PM - Abena Pokuaa - Teeth Whitening</li>
+                            <li>07/05/2025 - 11:45 AM - Yaw Mensa - Dental Bridge</li>
+                        </ul>
+                    </div>
+                </div>
+                
+                <!-- Past Appointments Tab -->
+                <div id="past-appointmentsTab" class="tab-content">
+                    <div class="dashboard-section">
+                        <h3 class="section-title">Past Appointments</h3>
+                        <ul class="dashboard-list">
+                            <li>28/04/2025 - 09:30 AM - Robert Davis - Tooth Filling - Completed</li>
+                            <li>27/04/2025 - 03:00 PM - Jane Smith - Dental Check-up - Completed</li>
+                            <li>25/04/2025 - 11:00 AM - Lisa Taylor - Consultation - Completed</li>
+                            <li>23/04/2025 - 02:30 PM - John Doe - X-Ray - Completed</li>
+                            <li>22/04/2025 - 10:15 AM - Kofi Annan - Root Canal - Completed</li>
+                            <li>20/04/2025 - 11:30 AM - Emily Brown - Cleaning - Completed</li>
+                            <li>19/04/2025 - 09:00 AM - Kwame Nkrumah - Consultation - Completed</li>
+                            <li>17/04/2025 - 03:45 PM - Ama Serwaa - Tooth Extraction - Completed</li>
+                            <li>15/04/2025 - 01:30 PM - Robert Davis - Follow-up - Completed</li>
+                            <li>12/04/2025 - 10:00 AM - Yaw Mensa - Teeth Whitening - Completed</li>
+                        </ul>
+                    </div>
+                </div>
+                
+                <!-- New Patients Tab -->
+                <div id="new-patientsTab" class="tab-content">
+                    <div class="dashboard-section">
+                        <h3 class="section-title">New Registered Patients</h3>
+                        <ul class="dashboard-list">
+                            <li>Sarah Wilson - ID: 1006 - Registered: 30/04/2025</li>
+                            <li>David Lee - ID: 1007 - Registered: 29/04/2025</li>
+                            <li>Lisa Taylor - ID: 1008 - Registered: 28/04/2025</li>
+                            <li>Akosua Mensah - ID: 1014 - Registered: 30/04/2025</li>
+                            <li>Kwabena Owusu - ID: 1015 - Registered: 29/04/2025</li>
+                            <li>Adwoa Boateng - ID: 1016 - Registered: 27/04/2025</li>
+                            <li>Kwaku Asante - ID: 1017 - Registered: 26/04/2025</li>
+                            <li>Afia Boamah - ID: 1018 - Registered: 25/04/2025</li>
+                        </ul>
+                    </div>
+                </div>
+                
+                <!-- Students Applications Tab -->
+                <div id="studentsTab" class="tab-content">
+                    <div class="dashboard-section">
+                        <h3 class="section-title">Dental Care Course Applications</h3>
+                        <ul class="dashboard-list">
+                            <li>Kwame Mensah - Applied: 20/04/2025 - Status: Under Review</li>
+                            <li>Abena Owusu - Applied: 22/04/2025 - Status: Under Review</li>
+                            <li>Kofi Adu - Applied: 25/04/2025 - Status: Under Review</li>
+                            <li>Ama Boateng - Applied: 18/04/2025 - Status: Accepted</li>
+                            <li>Yaw Osei - Applied: 15/04/2025 - Status: Accepted</li>
+                            <li>Akua Manu - Applied: 17/04/2025 - Status: Rejected</li>
+                            <li>Kwesi Appiah - Applied: 28/04/2025 - Status: Under Review</li>
+                            <li>Adwoa Kumi - Applied: 27/04/2025 - Status: Under Review</li>
+                            <li>Kojo Badu - Applied: 16/04/2025 - Status: Accepted</li>
+                            <li>Efua Benson - Applied: 14/04/2025 - Status: Rejected</li>
+                        </ul>
+                    </div>
+                </div>
+                
+                <!-- Reports Tab -->
+                <div id="reportsTab" class="tab-content">
+                    <div class="dashboard-section">
+                        <h3 class="section-title">Generate Reports</h3>
+                        <div style="margin-top: 20px;">
+                            <div class="form-group">
+                                <label for="reportType">Report Type</label>
+                                <select id="reportType" style="width: 100%; padding: 12px; border: 1px solid #ccc; border-radius: 8px; font-size: 16px;">
+                                    <option value="monthly">Monthly Patient Summary</option>
+                                    <option value="financial">Financial Summary</option>
+                                    <option value="procedures">Procedures Summary</option>
+                                    <option value="staff">Staff Performance</option>
+                                    <option value="inventory">Inventory Status</option>
+                                    <option value="student">Student Program Statistics</option>
+                                </select>
+                            </div>
+                            <div class="form-group">
+                                <label for="reportMonth">Month</label>
+                                <select id="reportMonth" style="width: 100%; padding: 12px; border: 1px solid #ccc; border-radius: 8px; font-size: 16px;">
+                                    <option value="1">January</option>
+                                    <option value="2">February</option>
+                                    <option value="3">March</option>
+                                    <option value="4">April</option>
+                                    <option value="5" selected>May</option>
+                                    <option value="6">June</option>
+                                    <option value="7">July</option>
+                                    <option value="8">August</option>
+                                    <option value="9">September</option>
+                                    <option value="10">October</option>
+                                    <option value="11">November</option>
+                                    <option value="12">December</option>
+                                </select>
+                            </div>
+                            <button class="login-btn" style="margin-top: 20px;">Generate Report</button>
+                        </div>
+                    </div>
+                    
+                    <div class="dashboard-section">
+                        <h3 class="section-title">Recent Reports</h3>
+                        <ul class="dashboard-list">
+                            <li>April 2025 - Monthly Patient Summary - Generated: 30/04/2025</li>
+                            <li>April 2025 - Financial Summary - Generated: 30/04/2025</li>
+                            <li>April 2025 - Inventory Status - Generated: 30/04/2025</li>
+                            <li>Q1 2025 - Quarterly Review - Generated: 15/04/2025</li>
+                            <li>March 2025 - Procedures Summary - Generated: 02/04/2025</li>
+                            <li>March 2025 - Staff Performance - Generated: 01/04/2025</li>
+                            <li>February 2025 - Monthly Patient Summary - Generated: 28/02/2025</li>
+                            <li>February 2025 - Student Program Statistics - Generated: 27/02/2025</li>
+                        </ul>
+                    </div>
+                </div>
+            </div>
+        </div>
+
+        <footer class="footer-line">
+                <a href="https://facebook.com/Healthy_Smile" target="_blank">
+                  <img src="facebook-photo.png" alt="Healthy_Smile" width="24">
+                </a>
+                <a href="https://twitter.com/Healthy_Smile" target="_blank">
+                  <img src="twitter-photo.png" alt="Healthy_Smile" width="24">
+                </a>
+                <a href="https://instagram.com/Healthy_Smile" target="_blank">
+                  <img src="instagram-photo.jpeg" alt="Healthy_Smile" width="24">
+                </a>
+                <a href="https://linkedin.com/Healthy_Smile" target="_blank">
+                    <img src="linkedin-photo.png" alt="Healthy_Smile" width="24">
+                </a>
+        </footer>
+
+        <script src="staff.js"></script>
+    </body>
+</html>

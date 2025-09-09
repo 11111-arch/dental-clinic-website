@@ -1,0 +1,443 @@
+
+<!DOCTYPE html>
+<html>
+    <head>
+        <title>Healthy Smile - Book an Appointment</title>
+        <link rel="icon" type="image/x-icon" href="dentalfavicon.jpeg">
+        <meta charset="UTF-8">
+        <meta name="viewport" content="width=device-width, initial-scale=1.0">
+        <link rel="stylesheet" href="appointment.css">
+    </head>
+    <body>
+
+        <div class="header">
+            <a href="index.html"><button class="home-button">HOME</button></a>
+            <a href="services.html"><button class="service-button">SERVICE</button></a>
+            <button class="appointment-button active">APPOINTMENT</button>
+            <a href="about.html"><button class="about-button">ABOUT</button></a>
+            <a href="staff.html"><button class="staff-button">STAFF PORTAL</button></a>
+        </div>
+
+        <div class="page-title">
+            <h1>Book Your Dental Appointment</h1>
+            <p>Schedule a visit, register as a new patient, or apply for our dental training program</p>
+        </div>
+
+        <div class="appointment-container">
+            <div class="tabs">
+                <button class="tab-btn active" data-tab="booking">Book Appointment</button>
+                <button class="tab-btn" data-tab="registration">New Patient Registration</button>
+                <button class="tab-btn" data-tab="student-application">Student Application</button>
+            </div>
+
+            <div class="tab-content">
+                <!-- Booking Form Tab -->
+                <div id="booking" class="tab-pane active">
+                    <h2>Schedule Your Visit</h2>
+                    <p class="form-intro">Please fill out the form below to request an appointment time. Our staff will confirm your appointment within 24 hours.</p>
+                    
+                    <form class="appointment-form" action="submit_appointment.php" method="post">
+                        <div class="form-row">
+                            <div class="form-group">
+                                <label for="name">Full Name</label>
+                                <input type="text" id="name" name="name" required>
+                            </div>
+                            <div class="form-group">
+                                <label for="phone">Phone Number</label>
+                                <input type="tel" id="phone" name="phone" required>
+                            </div>
+                        </div>
+
+                        <div class="form-row">
+                            <div class="form-group">
+                                <label for="email">Email Address</label>
+                                <input type="email" id="email" name="email" required>
+                            </div>
+                            <div class="form-group">
+                                <label for="service">Service Required</label>
+                                <select id="service" name="service" required>
+                                    <option value="" disabled selected>Select a service</option>
+                                    <option value="cleaning">Professional Cleaning</option>
+                                    <option value="whitening">Teeth Whitening</option>
+                                    <option value="filling">Dental Fillings</option>
+                                    <option value="root-canal">Root Canal Therapy</option>
+                                    <option value="crown">Crowns & Bridges</option>
+                                    <option value="dentures">Dentures</option>
+                                    <option value="check-up">Regular Check-up</option>
+                                    <option value="emergency">Dental Emergency</option>
+                                </select>
+                            </div>
+                        </div>
+
+                        <div class="form-row">
+                            <div class="form-group">
+                                <label for="date">Preferred Date</label>
+                                <input type="date" id="date" name="date" required>
+                            </div>
+                            <div class="form-group">
+                                <label for="time">Preferred Time</label>
+                                <select id="time" name="time" required>
+                                    <option value="" disabled selected>Select a time</option>
+                                    <option value="9:00">9:00 AM</option>
+                                    <option value="10:00">10:00 AM</option>
+                                    <option value="11:00">11:00 AM</option>
+                                    <option value="12:00">12:00 PM</option>
+                                    <option value="14:00">2:00 PM</option>
+                                    <option value="15:00">3:00 PM</option>
+                                    <option value="16:00">4:00 PM</option>
+                                    <option value="17:00">5:00 PM</option>
+                                </select>
+                            </div>
+                        </div>
+
+                        <div class="form-group full-width">
+                            <label for="notes">Additional Notes</label>
+                            <textarea id="notes" name="notes" rows="4" placeholder="Please mention any specific concerns or questions you have"></textarea>
+                        </div>
+
+                        <div class="form-group full-width">
+                            <button type="submit" class="submit-btn">Request Appointment</button>
+                        </div>
+                    </form>
+                </div>
+
+                <!-- Registration Form Tab -->
+                <div id="registration" class="tab-pane">
+                    <h2>New Patient Registration</h2>
+                    <p class="form-intro">Welcome to Healthy Smile Dental Care! Please complete this form to register as a new patient.</p>
+                    
+                    <form class="registration-form" action="submit_registration.php" method="post">
+                        <div class="form-section">
+                            <h3>Personal Information</h3>
+                            <div class="form-row">
+                                <div class="form-group">
+                                    <label for="reg-firstname">First Name</label>
+                                    <input type="text" id="reg-firstname" name="firstname" required>
+                                </div>
+                                <div class="form-group">
+                                    <label for="reg-lastname">Last Name</label>
+                                    <input type="text" id="reg-lastname" name="lastname" required>
+                                </div>
+                            </div>
+
+                            <div class="form-row">
+                                <div class="form-group">
+                                    <label for="reg-dob">Date of Birth</label>
+                                    <input type="date" id="reg-dob" name="dob" required>
+                                </div>
+                                <div class="form-group">
+                                    <label for="reg-gender">Gender</label>
+                                    <select id="reg-gender" name="gender" required>
+                                        <option value="" disabled selected>Select gender</option>
+                                        <option value="male">Male</option>
+                                        <option value="female">Female</option>
+                                        <option value="other">Other</option>
+                                        <option value="prefer-not">Prefer not to say</option>
+                                    </select>
+                                </div>
+                            </div>
+                        </div>
+
+                        <div class="form-section">
+                            <h3>Contact Information</h3>
+                            <div class="form-row">
+                                <div class="form-group">
+                                    <label for="reg-email">Email Address</label>
+                                    <input type="email" id="reg-email" name="email" required>
+                                </div>
+                                <div class="form-group">
+                                    <label for="reg-phone">Phone Number</label>
+                                    <input type="tel" id="reg-phone" name="phone" required>
+                                </div>
+                            </div>
+
+                            <div class="form-group full-width">
+                                <label for="reg-address">Address</label>
+                                <input type="text" id="reg-address" name="address" required>
+                            </div>
+
+                            <div class="form-row">
+                                <div class="form-group">
+                                    <label for="reg-city">City</label>
+                                    <input type="text" id="reg-city" name="city" required>
+                                </div>
+                                <div class="form-group">
+                                    <label for="reg-region">Region</label>
+                                    <input type="text" id="reg-region" name="region" required>
+                                </div>
+                            </div>
+                        </div>
+
+                        <div class="form-section">
+                            <h3>Dental History</h3>
+                            <div class="form-group full-width">
+                                <label for="reg-dental-history">Previous Dental History</label>
+                                <textarea id="reg-dental-history" name="dental-history" rows="4" placeholder="Please describe any previous dental treatments, issues, or concerns"></textarea>
+                            </div>
+
+                            <div class="form-group full-width">
+                                <label>Do you have any allergies or medical conditions we should be aware of?</label>
+                                <div class="radio-group">
+                                    <label><input type="radio" name="medical" value="yes"> Yes</label>
+                                    <label><input type="radio" name="medical" value="no"> No</label>
+                                </div>
+                            </div>
+
+                            <div class="form-group full-width" id="medical-details-group">
+                                <label for="medical-details">Please provide details:</label>
+                                <textarea id="medical-details" name="medical-details" rows="4"></textarea>
+                            </div>
+                        </div>
+
+                        <div class="form-group full-width">
+                            <div class="checkbox-group">
+                                <input type="checkbox" id="reg-terms" name="terms" required>
+                                <label for="reg-terms">I agree to the terms and conditions, and consent to the processing of my personal data for healthcare purposes.</label>
+                            </div>
+                        </div>
+
+                        <div class="form-group full-width">
+                            <button type="submit" class="submit-btn">Complete Registration</button>
+                        </div>
+                    </form>
+                </div>
+
+                <!-- Student Application Tab -->
+                <div id="student-application" class="tab-pane">
+                    <h2>Dental Training Program Application</h2>
+                    <p class="form-intro">Apply for our professional dental care training program for medical students. Complete the form below to be considered for our next intake.</p>
+                    
+                    <form class="student-application-form" action="submit_student_application.php" method="post" enctype="multipart/form-data">
+                        <div class="form-section">
+                            <h3>Personal Information</h3>
+                            <div class="form-row">
+                                <div class="form-group">
+                                    <label for="student-firstname">First Name</label>
+                                    <input type="text" id="student-firstname" name="firstname" required>
+                                </div>
+                                <div class="form-group">
+                                    <label for="student-lastname">Last Name</label>
+                                    <input type="text" id="student-lastname" name="lastname" required>
+                                </div>
+                            </div>
+
+                            <div class="form-row">
+                                <div class="form-group">
+                                    <label for="student-dob">Date of Birth</label>
+                                    <input type="date" id="student-dob" name="dob" required>
+                                </div>
+                                <div class="form-group">
+                                    <label for="student-gender">Gender</label>
+                                    <select id="student-gender" name="gender" required>
+                                        <option value="" disabled selected>Select gender</option>
+                                        <option value="male">Male</option>
+                                        <option value="female">Female</option>
+                                        <option value="other">Other</option>
+                                        <option value="prefer-not">Prefer not to say</option>
+                                    </select>
+                                </div>
+                            </div>
+                        </div>
+
+                        <div class="form-section">
+                            <h3>Contact Information</h3>
+                            <div class="form-row">
+                                <div class="form-group">
+                                    <label for="student-email">Email Address</label>
+                                    <input type="email" id="student-email" name="email" required>
+                                </div>
+                                <div class="form-group">
+                                    <label for="student-phone">Phone Number</label>
+                                    <input type="tel" id="student-phone" name="phone" required>
+                                </div>
+                            </div>
+
+                            <div class="form-group full-width">
+                                <label for="student-address">Address</label>
+                                <input type="text" id="student-address" name="address" required>
+                            </div>
+
+                            <div class="form-row">
+                                <div class="form-group">
+                                    <label for="student-city">City</label>
+                                    <input type="text" id="student-city" name="city" required>
+                                </div>
+                                <div class="form-group">
+                                    <label for="student-region">Region</label>
+                                    <input type="text" id="student-region" name="region" required>
+                                </div>
+                            </div>
+                        </div>
+
+                        <div class="form-section">
+                            <h3>Educational Background</h3>
+                            <div class="form-row">
+                                <div class="form-group">
+                                    <label for="student-institution">Current Medical Institution</label>
+                                    <input type="text" id="student-institution" name="institution" required placeholder="University/Medical School Name">
+                                </div>
+                                <div class="form-group">
+                                    <label for="student-study-year">Year of Study</label>
+                                    <select id="student-study-year" name="study-year" required>
+                                        <option value="" disabled selected>Select year</option>
+                                        <option value="1">1st Year</option>
+                                        <option value="2">2nd Year</option>
+                                        <option value="3">3rd Year</option>
+                                        <option value="4">4th Year</option>
+                                        <option value="5">5th Year</option>
+                                        <option value="6">6th Year</option>
+                                        <option value="graduated">Graduated</option>
+                                    </select>
+                                </div>
+                            </div>
+
+                            <div class="form-row">
+                                <div class="form-group">
+                                    <label for="student-field">Field of Study</label>
+                                    <select id="student-field" name="field" required>
+                                        <option value="" disabled selected>Select field</option>
+                                        <option value="medicine">Medicine</option>
+                                        <option value="dentistry">Dentistry</option>
+                                        <option value="nursing">Nursing</option>
+                                        <option value="pharmacy">Pharmacy</option>
+                                        <option value="public-health">Public Health</option>
+                                        <option value="other">Other Medical Field</option>
+                                    </select>
+                                </div>
+                                <div class="form-group">
+                                    <label for="student-other-field">If Other, please specify</label>
+                                    <input type="text" id="student-other-field" name="other-field">
+                                </div>
+                            </div>
+
+                            <div class="form-group full-width">
+                                <label for="student-transcript">Upload Academic Transcript (PDF)</label>
+                                <div class="file-upload">
+                                    <input type="file" id="student-transcript" name="transcript" accept=".pdf" required>
+                                </div>
+                            </div>
+                        </div>
+
+                        <div class="form-section">
+                            <h3>Course Selection</h3>
+                            <div class="form-group full-width">
+                                <label for="student-course">Preferred Dental Course</label>
+                                <select id="student-course" name="course" required>
+                                    <option value="" disabled selected>Select preferred course</option>
+                                    <option value="basic-dental">Basic Dental Care (4 weeks)</option>
+                                    <option value="advanced-dental">Advanced Dental Procedures (8 weeks)</option>
+                                    <option value="pediatric-dental">Pediatric Dental Care (6 weeks)</option>
+                                    <option value="emergency-dental">Emergency Dental Interventions (3 weeks)</option>
+                                    <option value="specialty-dental">Specialty Dental Techniques (10 weeks)</option>
+                                </select>
+                            </div>
+
+                            <div class="form-group full-width">
+                                <label for="student-session">Preferred Session</label>
+                                <select id="student-session" name="session" required>
+                                    <option value="" disabled selected>Select preferred session</option>
+                                    <option value="jan-feb">January - February</option>
+                                    <option value="mar-apr">March - April</option>
+                                    <option value="may-jun">May - June</option>
+                                    <option value="jul-aug">July - August</option>
+                                    <option value="sep-oct">September - October</option>
+                                    <option value="nov-dec">November - December</option>
+                                </select>
+                            </div>
+                        </div>
+
+                        <div class="form-section">
+                            <h3>Personal Statement</h3>
+                            <div class="form-group full-width">
+                                <label for="student-statement">Why are you interested in this dental training program?</label>
+                                <textarea id="student-statement" name="statement" rows="6" required placeholder="Please explain your interest in dentistry, career goals, and what you hope to gain from this program (300-500 words)"></textarea>
+                            </div>
+                            
+                            <div class="form-group full-width">
+                                <label for="student-experience">Prior Dental or Medical Experience (if any)</label>
+                                <textarea id="student-experience" name="experience" rows="4" placeholder="Please describe any relevant experience you have in dental or medical fields"></textarea>
+                            </div>
+                        </div>
+
+                        <div class="form-section">
+                            <h3>References</h3>
+                            <div class="form-row">
+                                <div class="form-group">
+                                    <label for="student-ref-name">Reference Name</label>
+                                    <input type="text" id="student-ref-name" name="ref-name" required placeholder="Professor/Supervisor Name">
+                                </div>
+                                <div class="form-group">
+                                    <label for="student-ref-position">Position</label>
+                                    <input type="text" id="student-ref-position" name="ref-position" required placeholder="Professor/Department Head/Supervisor">
+                                </div>
+                            </div>
+                            
+                            <div class="form-row">
+                                <div class="form-group">
+                                    <label for="student-ref-email">Reference Email</label>
+                                    <input type="email" id="student-ref-email" name="ref-email" required>
+                                </div>
+                                <div class="form-group">
+                                    <label for="student-ref-phone">Reference Phone</label>
+                                    <input type="tel" id="student-ref-phone" name="ref-phone" required>
+                                </div>
+                            </div>
+                        </div>
+
+                        <div class="form-group full-width">
+                            <div class="checkbox-group">
+                                <input type="checkbox" id="student-terms" name="terms" required>
+                                <label for="student-terms">I certify that all information provided is true and accurate. I understand that any false information may result in the rejection of my application.</label>
+                            </div>
+                        </div>
+
+                        <div class="form-group full-width">
+                            <button type="submit" class="submit-btn">Submit Application</button>
+                        </div>
+                    </form>
+                </div>
+            </div>
+        </div>
+
+        <div class="contact-info">
+            <div class="contact-card">
+                <div class="icon">📞</div>
+                <h3>Call Us</h3>
+                <p>+233 53 627 6083</p>
+                <p>Mon-Fri: 8AM - 6PM</p>
+                <p>Sat: 9AM - 3PM</p>
+            </div>
+            <div class="contact-card">
+                <div class="icon">📍</div>
+                <h3>Visit Us</h3>
+                <p>123 Queen's Court</p>
+                <p>Accra, Ghana</p>
+                <p>Near Central University</p>
+            </div>
+            <div class="contact-card">
+                <div class="icon">✉️</div>
+                <h3>Email Us</h3>
+                <p>appointments@healthysmile.com</p>
+                <p>info@healthysmile.com</p>
+                <p>We respond within 24hrs</p>
+            </div>
+        </div>
+
+        <footer class="footer-line">
+            <a href="https://facebook.com/Healthy_Smile" target="_blank">
+                <img src="facebook-photo.png" alt="Healthy_Smile">
+            </a>
+            <a href="https://twitter.com/Healthy_Smile" target="_blank">
+                <img src="twitter-photo.png" alt="Healthy_Smile">
+            </a>
+            <a href="https://instagram.com/Healthy_Smile" target="_blank">
+                <img src="instagram-photo.jpeg" alt="Healthy_Smile">
+            </a>
+            <a href="https://linkedin.com/Healthy_Smile" target="_blank">
+                <img src="linkedin-photo.png" alt="Healthy_Smile">
+            </a>
+        </footer>
+
+        <script src="appointment.js"></script>
+    </body>
+</html>

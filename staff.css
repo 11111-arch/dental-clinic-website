@@ -1,0 +1,349 @@
+            /* Global styles */
+            * {
+                margin: 0;
+                padding: 0;
+                box-sizing: border-box;
+                font-family: 'Arial', sans-serif;
+              }
+              
+              body {
+                background-image: url('dental-background.jpg.jpeg'); /* Replace with your dental setup image */
+                background-size: cover;
+                background-position: center;
+                background-repeat: no-repeat;
+                background-attachment: fixed;
+                color: #333;
+                line-height: 1.6;
+                min-height: 100vh;
+                position: relative;
+              }
+              
+              /* Header styles */
+              .header {
+                background-color: rgba(0, 119, 182, 0.9);
+                padding: 40px;
+                display: flex;
+                justify-content: center;
+                gap: 40px;
+                box-shadow: 0 4px 10px rgba(0, 0, 0, 0.2);
+                position: sticky;
+                top: 0;
+                z-index: 100;
+              }
+              
+              /* Button styles */
+              .header button {
+                background-color: transparent;
+                border: none;
+                color: white;
+                padding: 20px 30px;
+                font-weight: bold;
+                font-size: 24px;
+                cursor: pointer;
+                transition: all 0.3s ease;
+                border-radius: 8px;
+              }
+              
+              .header button:hover {
+                background-color: rgba(255, 255, 255, 0.2);
+                transform: translateY(-4px);
+              }
+              
+              /* Staff Portal Button - Distinct styling */
+              .staff-button {
+                background-color: rgba(0, 89, 137, 0.9) !important;
+                border: 2px solid white !important;
+              }
+              
+              .staff-button:hover {
+                background-color: rgba(0, 69, 107, 0.9) !important;
+              }
+              
+              /* Login Container */
+              .login-container {
+                width: 400px;
+                background-color: white;
+                border-radius: 16px;
+                padding: 40px;
+                box-shadow: 0 10px 30px rgba(0, 0, 0, 0.2);
+                margin: 120px auto;
+              }
+              
+              .login-header {
+                text-align: center;
+                margin-bottom: 30px;
+              }
+              
+              .login-header h1 {
+                color: #0077b6;
+                font-size: 32px;
+                margin-bottom: 10px;
+              }
+              
+              .login-header p {
+                color: #666;
+                font-size: 16px;
+              }
+              
+              .form-group {
+                margin-bottom: 25px;
+              }
+              
+              .form-group label {
+                display: block;
+                margin-bottom: 8px;
+                font-weight: bold;
+                color: #0077b6;
+              }
+              
+              .form-group input {
+                width: 100%;
+                padding: 15px;
+                border: 1px solid #ccc;
+                border-radius: 8px;
+                font-size: 16px;
+                transition: border 0.3s ease;
+              }
+              
+              .form-group input:focus {
+                border-color: #0077b6;
+                outline: none;
+              }
+              
+              .login-btn {
+                background-color: #0077b6;
+                color: white;
+                border: none;
+                padding: 15px 20px;
+                width: 100%;
+                border-radius: 8px;
+                font-size: 18px;
+                font-weight: bold;
+                cursor: pointer;
+                transition: all 0.3s ease;
+              }
+              
+              .login-btn:hover {
+                background-color: #005a8c;
+                transform: translateY(-2px);
+              }
+              
+              .back-link {
+                display: block;
+                text-align: center;
+                margin-top: 20px;
+                color: #0077b6;
+                text-decoration: none;
+                font-weight: bold;
+                transition: all 0.3s ease;
+              }
+              
+              .back-link:hover {
+                color: #005a8c;
+              }
+              
+              .error-message {
+                color: #d32f2f;
+                background-color: rgba(211, 47, 47, 0.1);
+                padding: 10px;
+                border-radius: 8px;
+                margin-bottom: 20px;
+                text-align: center;
+                display: none;
+              }
+              
+              /* Dashboard styles */
+              .dashboard {
+                display: none;
+                background-color: #f5f5f5;
+                min-height: 100vh;
+              }
+              
+              .dashboard-header {
+                background-color: #0077b6;
+                color: white;
+                padding: 20px 40px;
+                display: flex;
+                justify-content: space-between;
+                align-items: center;
+              }
+              
+              .welcome-text {
+                font-size: 24px;
+              }
+              
+              .logout-btn {
+                background-color: white;
+                color: #0077b6;
+                border: none;
+                padding: 10px 20px;
+                border-radius: 8px;
+                font-weight: bold;
+                cursor: pointer;
+                transition: all 0.3s ease;
+              }
+              
+              .logout-btn:hover {
+                background-color: #f0f0f0;
+              }
+              
+              .dashboard-nav {
+                display: flex;
+                background-color: #f0f0f0;
+                padding: 0 40px;
+                border-bottom: 1px solid #ddd;
+              }
+              
+              .nav-tab {
+                padding: 15px 25px;
+                cursor: pointer;
+                font-weight: bold;
+                color: #555;
+                transition: all 0.3s ease;
+                position: relative;
+              }
+              
+              .nav-tab:hover {
+                color: #0077b6;
+              }
+              
+              .nav-tab.active {
+                color: #0077b6;
+              }
+              
+              .nav-tab.active::after {
+                content: '';
+                position: absolute;
+                bottom: 0;
+                left: 0;
+                width: 100%;
+                height: 3px;
+                background-color: #0077b6;
+              }
+              
+              .dashboard-content {
+                padding: 40px;
+                display: flex;
+                flex-wrap: wrap;
+                gap: 30px;
+              }
+              
+              .dashboard-section {
+                flex: 1;
+                min-width: 300px;
+                background-color: white;
+                border-radius: 12px;
+                padding: 25px;
+                box-shadow: 0 2px 10px rgba(0, 0, 0, 0.1);
+              }
+              
+              .section-title {
+                color: #0077b6;
+                margin-bottom: 20px;
+                font-size: 22px;
+                border-bottom: 2px solid #0077b6;
+                padding-bottom: 10px;
+              }
+              
+              .dashboard-list {
+                list-style-type: none;
+              }
+              
+              .dashboard-list li {
+                padding: 15px 0;
+                border-bottom: 1px solid #eee;
+              }
+              
+              .dashboard-list li:last-child {
+                border-bottom: none;
+              }
+              
+              .tab-content {
+                display: none;
+                width: 100%;
+              }
+              
+              .tab-content.active {
+                display: flex;
+                flex-wrap: wrap;
+                gap: 30px;
+              }
+              
+              /* Footer Styles */
+              .footer-line {
+                background-color: rgba(0, 119, 182, 0.9); /* Matches header background */
+                width: 100%;
+                padding: 30px 0;
+                position: fixed;
+                bottom: 0;
+                left: 0;
+                display: flex;
+                justify-content: center;
+                align-items: center;
+                gap: 30px;
+                box-shadow: 0 -4px 10px rgba(0, 0, 0, 0.2);
+              }
+              
+              .footer-line a {
+                display: inline-flex;
+                align-items: center;
+                justify-content: center;
+                width: 40px;
+                height: 40px;
+                border-radius: 50%;
+                background-color: white;
+                transition: all 0.3s ease;
+              }
+              
+              .footer-line a:hover {
+                transform: translateY(-5px);
+                box-shadow: 0 5px 10px rgba(0, 0, 0, 0.2);
+              }
+              
+              .footer-line img {
+                width: 24px;
+                height: 24px;
+                object-fit: contain;
+              }
+              
+              /* Responsive adjustments */
+              @media (max-width: 768px) {
+                .login-container {
+                  width: 90%;
+                  max-width: 400px;
+                  padding: 30px;
+                }
+                
+                .dashboard-nav {
+                  overflow-x: auto;
+                  padding: 0 20px;
+                }
+                
+                .nav-tab {
+                  padding: 15px 15px;
+                  white-space: nowrap;
+                }
+                
+                .dashboard-content {
+                  padding: 20px;
+                }
+                
+                .dashboard-section {
+                  min-width: 100%;
+                }
+                
+                .footer-line {
+                  padding: 20px 0;
+                  gap: 20px;
+                }
+                
+                .footer-line a {
+                  width: 35px;
+                  height: 35px;
+                }
+                
+                .footer-line img {
+                  width: 20px;
+                  height: 20px;
+                }
+              }

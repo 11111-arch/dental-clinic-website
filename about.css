@@ -1,0 +1,498 @@
+            /* Global styles */
+            * {
+                margin: 0;
+                padding: 0;
+                box-sizing: border-box;
+                font-family: 'Arial', sans-serif;
+              }
+              
+              body {
+                background-color: #f8f9fa;
+                color: #333;
+                line-height: 1.6;
+                min-height: 100vh;
+                position: relative;
+                padding-bottom: 100px; /* Space for footer */
+              }
+              
+              /* Header styles - maintained from original */
+              .header {
+                background-color: rgba(0, 119, 182, 0.9);
+                padding: 40px;
+                display: flex;
+                justify-content: center;
+                gap: 40px;
+                box-shadow: 0 4px 10px rgba(0, 0, 0, 0.2);
+                position: sticky;
+                top: 0;
+                z-index: 100;
+              }
+              
+              /* Button styles - maintained from original */
+              .header button {
+                background-color: transparent;
+                border: none;
+                color: white;
+                padding: 20px 30px;
+                font-weight: bold;
+                font-size: 24px;
+                cursor: pointer;
+                transition: all 0.3s ease;
+                border-radius: 8px;
+              }
+              
+              .header button:hover, .header button.active {
+                background-color: rgba(255, 255, 255, 0.2);
+                transform: translateY(-4px);
+              }
+              
+              .header button.active {
+                border-bottom: 3px solid white;
+              }
+              
+              /* Hero Section */
+              .hero-section {
+                background-image: url('dental-team.jpg');
+                background-size: cover;
+                background-position: center;
+                height: 400px;
+                display: flex;
+                align-items: center;
+                justify-content: center;
+                text-align: center;
+                color: white;
+                position: relative;
+              }
+              
+              .hero-section::before {
+                content: '';
+                position: absolute;
+                top: 0;
+                left: 0;
+                right: 0;
+                bottom: 0;
+                background-color: rgba(0, 119, 182, 0.7);
+              }
+              
+              .hero-content {
+                position: relative;
+                z-index: 1;
+                max-width: 800px;
+                padding: 0 20px;
+              }
+              
+              .hero-content h1 {
+                font-size: 42px;
+                margin-bottom: 20px;
+                text-shadow: 2px 2px 4px rgba(0, 0, 0, 0.3);
+              }
+              
+              .hero-content p {
+                font-size: 22px;
+                text-shadow: 1px 1px 3px rgba(0, 0, 0, 0.3);
+              }
+              
+              /* About Container */
+              .about-container {
+                max-width: 1200px;
+                margin: 0 auto;
+                padding: 60px 20px;
+              }
+              
+              /* About Sections */
+              .about-section {
+                margin-bottom: 80px;
+              }
+              
+              .about-section h2 {
+                color: #0077b6;
+                font-size: 32px;
+                margin-bottom: 25px;
+                position: relative;
+                padding-bottom: 15px;
+              }
+              
+              .about-section h2::after {
+                content: '';
+                position: absolute;
+                bottom: 0;
+                left: 0;
+                width: 80px;
+                height: 3px;
+                background-color: #0077b6;
+              }
+              
+              .about-section p {
+                margin-bottom: 20px;
+                font-size: 17px;
+                color: #444;
+                line-height: 1.8;
+              }
+              
+              /* Our Story Section */
+              .our-story {
+                display: flex;
+                flex-wrap: wrap;
+                gap: 40px;
+                align-items: center;
+              }
+              
+              .about-image {
+                flex: 1;
+                min-width: 300px;
+              }
+              
+              .about-image img {
+                width: 100%;
+                border-radius: 10px;
+                box-shadow: 0 10px 30px rgba(0, 0, 0, 0.1);
+              }
+              
+              .about-content {
+                flex: 1.5;
+                min-width: 300px;
+              }
+              
+              /* Mission Vision Values */
+              .mission-vision {
+                display: flex;
+                flex-wrap: wrap;
+                gap: 30px;
+                margin: 60px 0;
+                text-align: center;
+              }
+              
+              .mission, .vision, .values {
+                flex: 1;
+                min-width: 250px;
+                background-color: white;
+                padding: 30px;
+                border-radius: 10px;
+                box-shadow: 0 5px 20px rgba(0, 0, 0, 0.05);
+                transition: transform 0.3s ease;
+              }
+              
+              .mission:hover, .vision:hover, .values:hover {
+                transform: translateY(-10px);
+              }
+              
+              .mission-vision .icon {
+                font-size: 40px;
+                margin-bottom: 20px;
+                color: #0077b6;
+              }
+              
+              .mission-vision h3 {
+                color: #0077b6;
+                font-size: 22px;
+                margin-bottom: 15px;
+              }
+              
+              /* Team Section */
+              .our-team {
+                text-align: center;
+              }
+              
+              .team-grid {
+                display: flex;
+                flex-wrap: wrap;
+                gap: 30px;
+                justify-content: center;
+                margin-top: 40px;
+              }
+              
+              .team-member {
+                flex: 1;
+                min-width: 280px;
+                max-width: 350px;
+                background-color: white;
+                border-radius: 10px;
+                overflow: hidden;
+                box-shadow: 0 5px 20px rgba(0, 0, 0, 0.08);
+                transition: transform 0.3s ease;
+              }
+              
+              .team-member:hover {
+                transform: translateY(-10px);
+              }
+              
+              .member-photo {
+                height: 250px;
+                overflow: hidden;
+              }
+              
+              .member-photo img {
+                width: 100%;
+                height: 100%;
+                object-fit: cover;
+                transition: transform 0.5s ease;
+              }
+              
+              .team-member:hover .member-photo img {
+                transform: scale(1.1);
+              }
+              
+              .team-member h4 {
+                color: #0077b6;
+                font-size: 20px;
+                margin: 20px 0 5px;
+              }
+              
+              .team-member .position {
+                color: #0077b6;
+                font-weight: bold;
+                margin-bottom: 10px;
+              }
+              
+              .team-member p {
+                padding: 0 20px;
+                margin-bottom: 15px;
+                font-size: 15px;
+              }
+              
+              /* Facility Section */
+              .facility {
+                margin-top: 80px;
+              }
+              
+              .facility-images {
+                display: flex;
+                flex-wrap: wrap;
+                gap: 20px;
+                margin-top: 30px;
+              }
+              
+              .facility-image {
+                flex: 1;
+                min-width: 250px;
+                text-align: center;
+              }
+              
+              .facility-image img {
+                width: 100%;
+                height: 200px;
+                object-fit: cover;
+                border-radius: 10px;
+                box-shadow: 0 5px 15px rgba(0, 0, 0, 0.1);
+                transition: transform 0.3s ease;
+              }
+              
+              .facility-image:hover img {
+                transform: scale(1.05);
+              }
+              
+              .facility-image p {
+                margin-top: 10px;
+                font-weight: bold;
+                color: #0077b6;
+              }
+              
+              /* Testimonials */
+              .testimonials {
+                text-align: center;
+              }
+              
+              .testimonial-slider {
+                display: flex;
+                flex-wrap: wrap;
+                gap: 30px;
+                margin-top: 40px;
+              }
+              
+              .testimonial {
+                flex: 1;
+                min-width: 280px;
+                background-color: white;
+                padding: 30px;
+                border-radius: 10px;
+                box-shadow: 0 5px 20px rgba(0, 0, 0, 0.05);
+                position: relative;
+              }
+              
+              .testimonial::before {
+                content: '"';
+                font-size: 80px;
+                color: rgba(0, 119, 182, 0.1);
+                position: absolute;
+                top: 20px;
+                left: 20px;
+                line-height: 0.6;
+              }
+              
+              .quote {
+                font-style: italic;
+                margin-bottom: 20px;
+                position: relative;
+                z-index: 1;
+              }
+              
+              .patient-info {
+                text-align: right;
+              }
+              
+              .patient-name {
+                font-weight: bold;
+                color: #0077b6;
+                margin-bottom: 5px;
+              }
+              
+              .patient-location {
+                font-size: 14px;
+                color: #777;
+              }
+              
+              /* CTA Section */
+              .cta-section {
+                background-color: rgba(0, 119, 182, 0.9);
+                color: white;
+                text-align: center;
+                padding: 60px 20px;
+                margin-bottom: 40px;
+                margin-top: -20px;
+              }
+              
+              .cta-section h2 {
+                font-size: 32px;
+                margin-bottom: 20px;
+              }
+              
+              .cta-section p {
+                max-width: 700px;
+                margin: 0 auto 30px;
+                font-size: 18px;
+              }
+              
+              .cta-buttons {
+                display: flex;
+                justify-content: center;
+                gap: 20px;
+                flex-wrap: wrap;
+              }
+              
+              .cta-button {
+                display: inline-block;
+                padding: 15px 30px;
+                border-radius: 50px;
+                text-decoration: none;
+                font-weight: bold;
+                transition: all 0.3s ease;
+              }
+              
+              .cta-button.book {
+                background-color: white;
+                color: #0077b6;
+              }
+              
+              .cta-button.learn {
+                background-color: transparent;
+                color: white;
+                border: 2px solid white;
+              }
+              
+              .cta-button:hover {
+                transform: translateY(-5px);
+                box-shadow: 0 5px 15px rgba(0, 0, 0, 0.2);
+              }
+              
+              /* Footer styles - from original */
+              .footer-line {
+                background-color: rgba(0, 119, 182, 0.9);
+                width: 100%;
+                padding: 30px 0;
+                position: fixed;
+                bottom: 0;
+                left: 0;
+                display: flex;
+                justify-content: center;
+                align-items: center;
+                gap: 30px;
+                box-shadow: 0 -4px 10px rgba(0, 0, 0, 0.2);
+                z-index: 90;
+              }
+              
+              .footer-line a {
+                display: inline-flex;
+                align-items: center;
+                justify-content: center;
+                width: 40px;
+                height: 40px;
+                border-radius: 50%;
+                background-color: white;
+                transition: all 0.3s ease;
+              }
+              
+              .footer-line a:hover {
+                transform: translateY(-5px);
+                box-shadow: 0 5px 10px rgba(0, 0, 0, 0.2);
+              }
+              
+              .footer-line img {
+                width: 24px;
+                height: 24px;
+                object-fit: contain;
+              }
+              
+              /* Responsive adjustments */
+              @media (max-width: 1200px) {
+                .header {
+                  flex-direction: column;
+                  gap: 20px;
+                }
+                
+                .hero-content h1 {
+                  font-size: 36px;
+                }
+              }
+              
+              @media (max-width: 768px) {
+                .our-story {
+                  flex-direction: column;
+                }
+                
+                .about-image {
+                  order: -1;
+                }
+                
+                .hero-section {
+                  height: 300px;
+                }
+                
+                .hero-content h1 {
+                  font-size: 28px;
+                }
+                
+                .hero-content p {
+                  font-size: 18px;
+                }
+                
+                .about-section h2 {
+                  font-size: 26px;
+                }
+                
+                .mission-vision {
+                  gap: 20px;
+                }
+                
+                .cta-section h2 {
+                  font-size: 26px;
+                }
+                
+                .cta-section p {
+                  font-size: 16px;
+                }
+                
+                .footer-line {
+                  padding: 20px 0;
+                  gap: 20px;
+                }
+                
+                .footer-line a {
+                  width: 35px;
+                  height: 35px;
+                }
+                
+                .footer-line img {
+                  width: 20px;
+                  height: 20px;
+                }
+              }

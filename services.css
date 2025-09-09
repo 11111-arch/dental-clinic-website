@@ -1,0 +1,269 @@
+            /* Global styles */
+            * {
+                margin: 0;
+                padding: 0;
+                box-sizing: border-box;
+                font-family: 'Arial', sans-serif;
+              }
+              
+              .body {
+                background-image: url('dental-background.jpg.jpeg'); /* Same as homepage */
+                background-size: cover;
+                background-position: center;
+                background-repeat: no-repeat;
+                background-attachment: fixed;
+                color: #333;
+                line-height: 1.6;
+                min-height: 100vh;
+                position: relative;
+                padding-bottom: 100px; /* Space for footer */
+              }
+              
+              /* Header styles - maintained from original */
+              .header {
+                background-color: rgba(0, 119, 182, 0.9);
+                padding: 40px;
+                display: flex;
+                justify-content: center;
+                gap: 40px;
+                box-shadow: 0 4px 10px rgba(0, 0, 0, 0.2);
+                position: sticky;
+                top: 0;
+                z-index: 100;
+              }
+              
+              /* Button styles - maintained from original */
+              .header button {
+                background-color: transparent;
+                border: none;
+                color: white;
+                padding: 20px 30px;
+                font-weight: bold;
+                font-size: 24px;
+                cursor: pointer;
+                transition: all 0.3s ease;
+                border-radius: 8px;
+              }
+              
+              .header button:hover, .header button.active {
+                background-color: rgba(255, 255, 255, 0.2);
+                transform: translateY(-4px);
+              }
+              
+              .header button.active {
+                border-bottom: 3px solid white;
+              }
+              
+              /* Services Container */
+              .services-container {
+                max-width: 1200px;
+                margin: 40px auto;
+                padding: 30px;
+                background-color: rgba(255, 255, 255, 0.9);
+                border-radius: 16px;
+                box-shadow: 0 4px 30px rgba(0, 0, 0, 0.1);
+              }
+              
+              .services-title {
+                text-align: center;
+                color: #0077b6;
+                margin-bottom: 40px;
+                font-size: 36px;
+                position: relative;
+                padding-bottom: 15px;
+              }
+              
+              .services-title:after {
+                content: '';
+                position: absolute;
+                bottom: 0;
+                left: 50%;
+                transform: translateX(-50%);
+                width: 100px;
+                height: 3px;
+                background-color: #0077b6;
+              }
+              
+              /* Service Cards Grid */
+              .service-grid {
+                display: grid;
+                grid-template-columns: repeat(auto-fill, minmax(300px, 1fr));
+                gap: 30px;
+              }
+              
+              .service-card {
+                background-color: white;
+                border-radius: 12px;
+                padding: 25px;
+                box-shadow: 0 5px 15px rgba(0, 0, 0, 0.1);
+                transition: transform 0.3s ease, box-shadow 0.3s ease;
+                text-align: center;
+              }
+              
+              .service-card:hover {
+                transform: translateY(-10px);
+                box-shadow: 0 15px 30px rgba(0, 0, 0, 0.15);
+              }
+              
+              .service-icon {
+                margin-bottom: 20px;
+              }
+              
+              .service-icon img {
+                width: 80px;
+                height: 80px;
+                object-fit: contain;
+              }
+              
+              .service-card h2 {
+                color: #0077b6;
+                margin-bottom: 15px;
+                font-size: 22px;
+              }
+              
+              .service-card p {
+                margin-bottom: 20px;
+                color: #555;
+              }
+              
+              .service-btn {
+                display: inline-block;
+                background-color: #0077b6;
+                color: white;
+                padding: 10px 20px;
+                border-radius: 50px;
+                text-decoration: none;
+                font-weight: bold;
+                transition: all 0.3s ease;
+              }
+              
+              .service-btn:hover {
+                background-color: #005b8c;
+                transform: scale(1.05);
+              }
+              
+              /* Service Highlight Section */
+              .service-highlight {
+                background-color: rgba(0, 119, 182, 0.85);
+                padding: 60px 20px;
+                margin: 60px 0;
+                color: white;
+              }
+              
+              .highlight-content {
+                max-width: 800px;
+                margin: 0 auto;
+                text-align: center;
+              }
+              
+              .highlight-content h2 {
+                font-size: 32px;
+                margin-bottom: 20px;
+              }
+              
+              .highlight-content p {
+                font-size: 18px;
+                margin-bottom: 30px;
+                line-height: 1.8;
+              }
+              
+              .highlight-btn {
+                display: inline-block;
+                background-color: white;
+                color: #0077b6;
+                padding: 12px 25px;
+                border-radius: 50px;
+                text-decoration: none;
+                font-weight: bold;
+                transition: all 0.3s ease;
+              }
+              
+              .highlight-btn:hover {
+                background-color: #f0f0f0;
+                transform: scale(1.05);
+                box-shadow: 0 5px 15px rgba(0, 0, 0, 0.2);
+              }
+              
+              /* Footer styles - updated from original */
+              .footer-line {
+                background-color: rgba(0, 119, 182, 0.9);
+                width: 100%;
+                padding: 30px 0;
+                position: fixed;
+                bottom: 0;
+                left: 0;
+                display: flex;
+                justify-content: center;
+                align-items: center;
+                gap: 30px;
+                box-shadow: 0 -4px 10px rgba(0, 0, 0, 0.2);
+                z-index: 90;
+              }
+              
+              .footer-line a {
+                display: inline-flex;
+                align-items: center;
+                justify-content: center;
+                width: 40px;
+                height: 40px;
+                border-radius: 50%;
+                background-color: white;
+                transition: all 0.3s ease;
+              }
+              
+              .footer-line a:hover {
+                transform: translateY(-5px);
+                box-shadow: 0 5px 10px rgba(0, 0, 0, 0.2);
+              }
+              
+              .footer-line img {
+                width: 24px;
+                height: 24px;
+                object-fit: contain;
+              }
+              
+              /* Responsive adjustments */
+              @media (max-width: 1200px) {
+                .header {
+                  flex-direction: column;
+                  gap: 20px;
+                }
+                
+                .service-grid {
+                  grid-template-columns: repeat(auto-fill, minmax(250px, 1fr));
+                }
+              }
+              
+              @media (max-width: 768px) {
+                .services-container {
+                  padding: 20px;
+                  margin: 20px 15px;
+                }
+                
+                .service-grid {
+                  grid-template-columns: 1fr;
+                }
+                
+                .footer-line {
+                  padding: 20px 0;
+                  gap: 20px;
+                }
+                
+                .footer-line a {
+                  width: 35px;
+                  height: 35px;
+                }
+                
+                .footer-line img {
+                  width: 20px;
+                  height: 20px;
+                }
+                
+                .services-title {
+                  font-size: 28px;
+                }
+                
+                .highlight-content h2 {
+                  font-size: 26px;
+                }
+              }
